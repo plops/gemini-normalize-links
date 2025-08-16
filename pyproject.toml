@@ -1,0 +1,19 @@
+[project]
+name = "normalize-links"
+version = "0.1.0"
+description = "A tool to convert HTML with Google redirect links to a clean Markdown list."
+authors = [{ name = "Your Name", email = "wolpumba@gmail.com" }]
+requires-python = ">=3.8"
+dependencies = [
+    "beautifulsoup4>=4.12.3",
+    "lxml>=5.2.2",
+    "requests>=2.31.0",
+    "loguru>=0.7.2",
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project.scripts]
+normalize-links = "normalize_links.main:main"
